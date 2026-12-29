@@ -32,7 +32,7 @@ The system gathers the figures and does the sums. The loan officer spends time o
 
 I ran the calculation on 4,454 applications from a public credit scoring dataset on Kaggle.
 
-![Bar charts: applications in each group, and the share marked as bad credit in each group](docs/img/sample_results.png)
+![Results: 37.9% of applications were clear, 41.1% needed more questions and 21.1% did not have enough left. Bad credit marks were 8.9%, 37.6% and 44.3%](docs/img/sample_results.png)
 
 | Suggested next step | Applications | Share | Marked as bad credit in the file |
 |---|---|---|---|
